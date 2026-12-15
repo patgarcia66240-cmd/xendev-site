@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /mydoctors/
+Disallow: /e-calendar/
+
+Sitemap: https://xendev.eu/sitemap.xml

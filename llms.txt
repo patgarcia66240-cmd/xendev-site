@@ -1,0 +1,7 @@
+# xendev
+
+> xendev conçoit des logiciels locaux, sobres et sûrs : des outils qui restent chez toi.
+
+## Projets
+- [xendev.eu](https://xendev.eu/) : présentation des six projets — ARIA, ARIA Remote, ForgeCAD, PDF Studio, MyDoctors, Comic Genius Pro.
+- [MyDoctors](https://xendev.eu/mydoctors.html) : carnet de santé personnel. Centraliser ses praticiens, suivre ses rendez-vous avec des rappels avant chaque consultation, garder journal après consultation, suivi des ordonnances, documents attachés aux praticiens et frise du parcours de soins. L'espace MyDoctors lui-même est privé, derrière connexion, et ne doit pas être indexé.
